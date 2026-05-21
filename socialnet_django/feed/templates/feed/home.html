@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Postări recente</h1>
+
+<div class="feed-controls">
+    <a href="?sort=author&order=asc{% if request.GET.autor %}&autor={{ request.GET.autor }}{% endif %}" class="link-style">
+        🔤 Autor A-Z
+    </a>
+
+    <a href="?sort=author&order=desc{% if request.GET.autor %}&autor={{ request.GET.autor }}{% endif %}" class="link-style">
+        🔤 Autor Z-A
+    </a>
+
+    <a href="?sort=date&order=desc{% if request.GET.autor %}&autor={{ request.GET.autor }}{% endif %}" class="link-style">
+        🆕 Cele mai noi
+    </a>
+
+    <a href="?sort=date&order=asc{% if request.GET.autor %}&autor={{ request.GET.autor }}{% endif %}" class="link-style">
+        ⏳ Cele mai vechi
+    </a>
+
+</div>
+
+{% for post in posts %}
+<article
+    class="post clickable-post"
+    onclick="window.location='{{ post.get_absolute_url }}'">
+
+    <h3>
+        <a href="/?autor={{ post.author.username }}"
+           class="link-style"
+           onclick="event.stopPropagation();">
+            {{ post.author.username }}
+        </a>
+    </h3>
+
+    <p>{{ post.content }}</p>
+
+    <small>{{ post.created_at|date:"d M Y, H:i" }}</small>
+
+</article>
+{% empty %}
+<p>Nu există postări încă.</p>
+{% endfor %}
+
+{% if is_paginated %}
+<nav class="pagination ">
+    {% if page_obj.has_previous %}
+    <a href="?page={{ page_obj.previous_page_number }}" class="link-style">‹ Anterior</a>
+    {% endif %}
+    <span>Pagina {{ page_obj.number }} din {{ page_obj.paginator.num_pages }}</span>
+    {% if page_obj.has_next %}
+    <a href="?page={{ page_obj.next_page_number }}" class="link-style">Următor ›</a>
+    {% endif %}
+</nav>
+{% endif %}
+{% endblock %}

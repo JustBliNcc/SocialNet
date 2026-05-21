@@ -1,0 +1,53 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} SocialNet {% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'feed/css/main.css' %}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+<body class="theme-lake">
+{% include 'partials/_navbar.html' %}
+    <main class="container">
+            {% block content %} {% endblock %}
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>SocialNet</h3>
+            <p>O mini rețea socială construită cu Django pentru a învăța dezvoltarea web modernă.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Pagini</h3>
+            <ul>
+                <a href="{% url 'feed:home' %}" class="logo">SocialNet</a>
+                <a href="{% url 'feed:about' %}" class="idk">About Us</a>
+                <a href="{% url 'feed:gallery' %}" class="idk">Gallery</a>
+                <a href="{% url 'feed:contact' %}" class="idk">Contact</a>
+                <a href="{% url 'feed:faq' %}" class="idk">FAQ</a>
+                <a href="{% url 'feed:termeni' %}" class="idk">Termeni si Conditii</a>
+                <a href="{% url 'feed:confidentialitate' %}" class="idk">Confidentialitate</a>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Resurse</h3>
+            <ul>
+                <li><a href="https://docs.djangoproject.com" target="_blank">Documentație Django</a></li>
+                <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 SocialNet. Curs Django.</p>
+    </div>
+</footer>
+</body>
+</html>

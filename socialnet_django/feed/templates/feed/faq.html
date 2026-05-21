@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Întrebări frecvente · SocialNet{% endblock %}
+
+{% block content %}
+    <h2>Întrebări frecvente</h2>
+    <p>Răspunsuri la cele mai comune întrebări despre SocialNet.</p>
+
+    <section class="faq-list">
+        <details>
+            <summary>Ce este SocialNet?</summary>
+            <p>SocialNet este o mini rețea socială, construită ca proiect didactic
+            în cadrul cursului de Django. Permite utilizatorilor să posteze mesaje
+            scurte, să comenteze și să urmărească alte conturi.</p>
+        </details>
+
+        <details>
+            <summary>Este gratuit?</summary>
+            <p>Da. SocialNet este complet gratuit și nu colectează date personale
+            în scopuri comerciale.</p>
+        </details>
+
+        <details>
+            <summary>Cu ce tehnologii este construit?</summary>
+            <p>Backend-ul este construit cu Python și Django. Frontend-ul folosește
+            HTML, CSS și (în lecțiile viitoare) JavaScript. Datele sunt stocate
+            într-o bază SQLite în dezvoltare și PostgreSQL în producție.</p>
+        </details>
+
+        <details>
+            <summary>Pot contribui la proiect?</summary>
+            <p>Cu siguranță! SocialNet este open-source. Vezi pagina
+            <a href="{% url 'feed:contact' %}">Contact</a> pentru detalii.</p>
+        </details>
+
+        <details>
+            <summary>Unde îmi sunt stocate datele?</summary>
+            <p>Datele tale sunt stocate pe serverele noastre, criptate. Nu sunt
+            partajate cu terți și pot fi șterse oricând la cererea ta.</p>
+        </details>
+    </section>
+{% endblock %}

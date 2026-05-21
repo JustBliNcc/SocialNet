@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}Pagina nu a fost găsită · SocialNet{% endblock %}
+
+{% block content %}
+    <div class="error-page link-style">
+        <h2>404 — Pagina nu a fost găsită</h2>
+        <p class="lead">Hopa! Pagina pe care o cauți nu există sau a fost mutată.</p>
+
+        <p>Câteva sugestii:</p>
+        <ul>
+            <li>Verifică dacă ai scris corect URL-ul</li>
+            <li>Întoarce-te la <a href="{% url 'feed:home' %}">pagina principală</a></li>
+            <li>Răsfoiește <a href="{% url 'feed:faq' %}">întrebările frecvente</a></li>
+            <li>Sau <a href="{% url 'feed:contact' %}">contactează-ne</a> dacă crezi că e o eroare</li>
+        </ul>
+    </div>
+{% endblock %}

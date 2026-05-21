@@ -1,0 +1,60 @@
+stil 1
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2px;
+}
+
+.gallery img {
+    width: 50%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+stil 2
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+stil 3
+
+.gallery {
+    column-count: 3;
+    column-gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.container {
+    flex: 1;  /* 🔥 cheia */
+
+    position: relative;
+    z-index: 1;
+
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: center;
+
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+
+    border-radius: 16px;
+    padding: 20px;
+}

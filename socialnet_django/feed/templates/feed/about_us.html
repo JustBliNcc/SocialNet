@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} Acasa {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'feed/css/about_us.css' %}">
+{% endblock %}
+
+{% block content %} 
+    <h1>Cine suntem noi?</h1>
+    <p> Eu sunt Radu-Ionut(alegeti voi)
+        <br>si o sa uploadez aici     </p>
+
+    <div class="container">
+        <div class="cascade">
+            <span>Cele</span>
+            <span>mai</span>
+            <span>poze</span>
+            <span>cu</span>
+            <span>Moa</span>
+        </div>
+    </div>
+
+{% endblock %}

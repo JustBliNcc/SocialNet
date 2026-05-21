@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} Contact {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'feed/css/about_us.css' %}">
+{% endblock %}
+
+{% block content %} 
+    <h2>Contactează-ne</h2>
+    <p>Ai întrebări, sugestii sau vrei să colaborăm? Scrie-ne.</p>
+
+    <h3>Date de contact</h3>
+    <ul>
+        <li><strong>Email:</strong> contact@socialnet.ro</li>
+        <li><strong>Oraș:</strong> București, România</li>
+        <li><strong>Program:</strong> Luni–Vineri, 09:00–17:00</li>
+    </ul>
+
+    <h3>Urmărește-ne</h3>
+    <ul>
+        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+    </ul>
+
+    <p><em>Notă: SocialNet e un proiect didactic. Datele de mai sus sunt fictive.</em></p>
+{% endblock %}

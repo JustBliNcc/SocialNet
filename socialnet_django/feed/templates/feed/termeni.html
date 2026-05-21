@@ -1,0 +1,233 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} Termeni și Condiții {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'feed/css/terms.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terms-wrapper">
+
+    <div class="terms-header">
+        <span class="terms-badge">Document legal</span>
+        <h1>Termeni și Condiții</h1>
+        <p class="terms-meta">Ultima actualizare: <strong>1 ianuarie 2025</strong> &nbsp;·&nbsp; Versiunea <strong>2.0</strong></p>
+        <p class="terms-intro">
+            Vă rugăm să citiți cu atenție acești Termeni și Condiții înainte de a utiliza platforma SocialNet.
+            Prin crearea unui cont sau utilizarea serviciilor noastre, confirmați că ați citit, înțeles și acceptat
+            în totalitate prevederile de mai jos.
+        </p>
+    </div>
+
+    <nav class="terms-toc">
+        <p class="toc-title">Cuprins</p>
+        <ol>
+            <li><a href="#sect1">Definiții și terminologie</a></li>
+            <li><a href="#sect2">Acceptarea termenilor</a></li>
+            <li><a href="#sect3">Crearea și securitatea contului</a></li>
+            <li><a href="#sect4">Conținut generat de utilizatori</a></li>
+            <li><a href="#sect5">Reguli de conduită</a></li>
+            <li><a href="#sect6">Drepturi de proprietate intelectuală</a></li>
+            <li><a href="#sect7">Confidențialitate și date personale</a></li>
+            <li><a href="#sect8">Limitarea răspunderii</a></li>
+            <li><a href="#sect9">Suspendarea și închiderea contului</a></li>
+            <li><a href="#sect10">Modificări ale termenilor</a></li>
+            <li><a href="#sect11">Legislație aplicabilă</a></li>
+            <li><a href="#sect12">Contact</a></li>
+        </ol>
+    </nav>
+
+    <div class="terms-body">
+
+        <section id="sect1">
+            <h2>1. Definiții și terminologie</h2>
+            <p>În cuprinsul acestui document, următorii termeni au semnificațiile descrise mai jos:</p>
+            <ul>
+                <li><strong>„Platforma"</strong> – site-ul web SocialNet, accesibil la adresa <em>socialnet.ro</em>, împreună cu toate serviciile și funcționalitățile asociate.</li>
+                <li><strong>„Utilizator"</strong> – orice persoană fizică sau juridică care accesează, navighează sau utilizează Platforma, indiferent dacă deține sau nu un cont înregistrat.</li>
+                <li><strong>„Cont"</strong> – profilul personal creat prin înregistrarea pe Platformă, protejat prin credențiale de autentificare.</li>
+                <li><strong>„Conținut"</strong> – orice text, imagine, videoclip, link, comentariu sau alt material publicat, încărcat sau distribuit prin intermediul Platformei.</li>
+                <li><strong>„SocialNet"</strong> sau <strong>„noi"</strong> – entitatea care administrează și operează Platforma, cu sediul în București, România.</li>
+            </ul>
+        </section>
+
+        <section id="sect2">
+            <h2>2. Acceptarea termenilor</h2>
+            <p>
+                Utilizarea Platformei constituie acceptul dumneavoastră expres față de acești Termeni și Condiții,
+                precum și față de <a href="#">Politica de Confidențialitate</a> și <a href="#">Politica privind Cookie-urile</a>.
+                Dacă nu sunteți de acord cu oricare dintre prevederile prezentului document, vă rugăm să nu utilizați Platforma.
+            </p>
+            <p>
+                Persoanele cu vârsta sub 16 ani nu pot utiliza Platforma fără acordul explicit al unui părinte sau tutore legal.
+                SocialNet nu colectează intenționat date personale de la minori sub 16 ani.
+            </p>
+        </section>
+
+        <section id="sect3">
+            <h2>3. Crearea și securitatea contului</h2>
+            <p>
+                Pentru a accesa funcționalitățile complete ale Platformei, este necesară crearea unui cont. La înregistrare,
+                vă obligați să furnizați informații corecte, complete și actuale.
+            </p>
+            <p>Răspundeți în întregime pentru:</p>
+            <ul>
+                <li>menținerea confidențialității parolei și a datelor de autentificare;</li>
+                <li>toate activitățile desfășurate prin intermediul contului dumneavoastră;</li>
+                <li>notificarea imediată a SocialNet în cazul unui acces neautorizat sau al oricărei breșe de securitate.</li>
+            </ul>
+            <p>
+                SocialNet nu poate fi ținut responsabil pentru pierderile sau daunele cauzate de nerespectarea obligațiilor
+                privind securitatea contului.
+            </p>
+        </section>
+
+        <section id="sect4">
+            <h2>4. Conținut generat de utilizatori</h2>
+            <p>
+                Prin publicarea de Conținut pe Platformă, acordați SocialNet o licență neexclusivă, mondială, gratuită
+                și transferabilă, de a utiliza, reproduce, distribui, modifica și afișa respectivul Conținut în
+                scopul operării și promovării Platformei.
+            </p>
+            <p>Declarați și garantați că:</p>
+            <ul>
+                <li>dețineți toate drepturile necesare asupra Conținutului publicat;</li>
+                <li>Conținutul nu încalcă drepturile de proprietate intelectuală ale terților;</li>
+                <li>Conținutul respectă legislația română și europeană în vigoare.</li>
+            </ul>
+            <div class="terms-note">
+                <strong>Notă importantă:</strong> SocialNet își rezervă dreptul de a elimina orice Conținut care
+                încalcă acești Termeni, fără notificare prealabilă și fără a fi obligat să justifice decizia.
+            </div>
+        </section>
+
+        <section id="sect5">
+            <h2>5. Reguli de conduită</h2>
+            <p>Utilizatorii Platformei se angajează să nu:</p>
+            <ul>
+                <li>publice conținut ilegal, ofensator, defăimător, obscen sau care incită la ură sau violență;</li>
+                <li>hărțuiască, intimideze sau amenințe alți utilizatori;</li>
+                <li>distribuie spam, mesaje nesolicitate sau materiale publicitare neautorizate;</li>
+                <li>utilizeze roboți, scraper-e sau orice mijloace automatizate pentru accesarea Platformei;</li>
+                <li>încerce să acceseze neautorizat conturile altor utilizatori sau sistemele informatice ale SocialNet;</li>
+                <li>colecteze date personale ale altor utilizatori fără consimțământul acestora;</li>
+                <li>creeze identități false sau să se prezinte drept altă persoană sau entitate.</li>
+            </ul>
+            <p>Încălcarea acestor reguli poate conduce la suspendarea sau ștergerea contului, fără restituirea
+            eventualelor sume achitate.</p>
+        </section>
+
+        <section id="sect6">
+            <h2>6. Drepturi de proprietate intelectuală</h2>
+            <p>
+                Toate elementele Platformei – inclusiv, dar fără a se limita la: logo-ul, designul, interfața,
+                codul sursă, textele, graficele și funcționalitățile – sunt proprietatea exclusivă a SocialNet
+                sau a licențiatorilor săi și sunt protejate de legislația privind drepturile de autor și proprietatea
+                intelectuală.
+            </p>
+            <p>
+                Este interzisă reproducerea, distribuirea, modificarea sau utilizarea comercială a oricăror elemente
+                ale Platformei fără acordul scris prealabil al SocialNet.
+            </p>
+        </section>
+
+        <section id="sect7">
+            <h2>7. Confidențialitate și date personale</h2>
+            <p>
+                Prelucrarea datelor cu caracter personal se realizează în conformitate cu Regulamentul (UE) 2016/679
+                (GDPR) și cu legislația națională aplicabilă. Vă recomandăm consultarea <a href="#">Politicii de
+                Confidențialitate</a> pentru detalii complete privind tipul datelor colectate, scopul prelucrării,
+                drepturile de care beneficiați și modalitățile de exercitare a acestora.
+            </p>
+            <p>
+                Prin utilizarea Platformei, confirmați că ați luat la cunoștință prevederile Politicii de
+                Confidențialitate și că sunteți de acord cu prelucrarea datelor dumneavoastră în condițiile descrise.
+            </p>
+        </section>
+
+        <section id="sect8">
+            <h2>8. Limitarea răspunderii</h2>
+            <p>
+                Platforma este furnizată „ca atare" (<em>as is</em>), fără garanții de orice natură, expresă sau implicită.
+                SocialNet nu garantează că serviciile vor fi disponibile neîntrerupt, fără erori sau că rezultatele
+                obținute vor fi exacte sau fiabile.
+            </p>
+            <p>
+                În limita maximă permisă de lege, SocialNet nu răspunde pentru daune indirecte, incidentale, speciale
+                sau consecutive, inclusiv pierderi de date, profituri sau oportunități de afaceri, rezultate din utilizarea
+                sau imposibilitatea utilizării Platformei.
+            </p>
+            <p>
+                Răspunderea totală a SocialNet față de un utilizator nu va depăși, în niciun caz, suma plătită de
+                acesta către SocialNet în ultimele 12 luni, sau 50 RON dacă nu a existat nicio plată.
+            </p>
+        </section>
+
+        <section id="sect9">
+            <h2>9. Suspendarea și închiderea contului</h2>
+            <p>SocialNet poate suspenda sau închide contul unui utilizator, cu sau fără notificare prealabilă, în cazul în care:</p>
+            <ul>
+                <li>sunt încălcate prevederile acestor Termeni și Condiții;</li>
+                <li>există suspiciuni rezonabile de activitate frauduloasă sau ilegală;</li>
+                <li>contul nu a fost utilizat timp de peste 24 de luni consecutive.</li>
+            </ul>
+            <p>
+                Utilizatorul poate solicita oricând închiderea contului propriu prin accesarea setărilor de profil
+                sau prin transmiterea unei cereri la adresa <strong>contact@socialnet.ro</strong>. Datele asociate
+                contului vor fi gestionate conform Politicii de Confidențialitate.
+            </p>
+        </section>
+
+        <section id="sect10">
+            <h2>10. Modificări ale termenilor</h2>
+            <p>
+                SocialNet își rezervă dreptul de a modifica acești Termeni și Condiții în orice moment.
+                Modificările vor fi comunicate prin publicarea versiunii actualizate pe Platformă și, în cazul
+                modificărilor semnificative, prin notificare prin e-mail la adresa asociată contului.
+            </p>
+            <p>
+                Continuarea utilizării Platformei după data intrării în vigoare a modificărilor constituie acceptul
+                tacit al noilor termeni. Dacă nu sunteți de acord cu modificările, aveți dreptul de a vă închide
+                contul înainte de data intrării în vigoare a acestora.
+            </p>
+        </section>
+
+        <section id="sect11">
+            <h2>11. Legislație aplicabilă și soluționarea disputelor</h2>
+            <p>
+                Acești Termeni și Condiții sunt guvernați de legislația română în vigoare. Orice dispută rezultată
+                din sau în legătură cu utilizarea Platformei va fi supusă jurisdicției exclusive a instanțelor
+                competente din București, România.
+            </p>
+            <p>
+                Înainte de a recurge la căi judiciare, vă încurajăm să contactați echipa SocialNet pentru
+                soluționarea amiabilă a oricărui litigiu. De asemenea, utilizatorii cu domiciliul în UE au dreptul
+                de a apela la platforma europeană de soluționare online a litigiilor (SOL), disponibilă la
+                <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">ec.europa.eu/consumers/odr</a>.
+            </p>
+        </section>
+
+        <section id="sect12">
+            <h2>12. Contact</h2>
+            <p>Pentru orice întrebări sau nelămuriri legate de acești Termeni și Condiții, ne puteți contacta:</p>
+            <ul>
+                <li><strong>E-mail:</strong> legal@socialnet.ro</li>
+                <li><strong>Adresă poștală:</strong> Str. Exemplu nr. 10, Sector 1, București, 010001, România</li>
+                <li><strong>Program:</strong> Luni – Vineri, 09:00 – 17:00</li>
+            </ul>
+            <p><em>Notă: SocialNet este un proiect didactic. Datele de contact de mai sus sunt fictive.</em></p>
+        </section>
+
+    </div>
+
+    <div class="terms-footer">
+        <p>Prin utilizarea platformei SocialNet, confirmați că ați citit și acceptat acești Termeni și Condiții în integralitatea lor.</p>
+        <p class="terms-version">Versiunea 2.0 &nbsp;·&nbsp; Valabilă începând cu 1 ianuarie 2025</p>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} Poze cu Moa {% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'feed/css/gallery.css' %}">
+{% endblock %}
+
+{% block content %} 
+    <h1> Poze random cu Moa</h1>
+    <p> Un mini album construit poza cu poza</p> 
+
+<div class="gallery">
+    <img src="{% static 'feed/images/image.jpeg' %}" alt="">
+    <img src="{% static 'feed/images/image2.jpeg' %}" alt="">
+    <img src="{% static 'feed/images/image3.jpeg' %}" alt="">
+</div>
+{% endblock %}

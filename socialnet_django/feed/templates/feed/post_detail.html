@@ -1,0 +1,43 @@
+{% extends 'base.html' %} 
+  
+{% block title %}Postare de {{ post.author.username }}{% endblock %} 
+  
+{% block content %} 
+    <article class="post"> 
+        <h2>{{ post.author.username }}</h2> 
+        <p>{{ post.content }}</p> 
+        <small>{{ post.created_at|date:"d M Y, H:i" }}</small> 
+    </article> 
+  
+    <div class="post-navigation">
+
+    {% if previous_post %}
+        <a href="{{ previous_post.get_absolute_url }}" class="link-style">
+            ← Postare anterioară
+        </a>
+    {% endif %}
+
+    {% if next_post %}
+        <a href="{{ next_post.get_absolute_url }}" class="link-style">
+            Postare următoare →
+        </a>
+    {% endif %}
+
+    </div>
+
+    <h3>Alte postări de {{ post.author.username }}</h3>
+
+    <ul>
+        {% for related in related_posts %}
+            <li>
+                <a href="{{ related.get_absolute_url }}" class="link-style">
+                    {{ related.content|truncatechars:40 }}
+                </a>
+            </li>
+        {% empty %}
+            <li>Nu există alte postări.</li>
+        {% endfor %}
+    </ul>
+
+    <a href="{% url 'feed:home' %}" class="link-style">‹ Înapoi la feed</a> 
+{% endblock %}
